@@ -2,6 +2,8 @@
 
 名前が`-toolkit`で終わるスキル（toolkit）を作り，直し，拡張する．toolkitは，対象ごとにスクリプトとレシピをまとめ，次回以降の作業で消費するコンテキストを減らし，速度と正確性を上げる．
 
+> **English summary:** toolkit-smith is a meta-skill for Claude Code that creates, fixes, and extends `<target>-toolkit` skills. A toolkit is a general-purpose pattern that works for any target, such as a service, a device, or a data source. It collects scripts and step-by-step recipes for that target, so later tasks use less context and run faster and more accurately. The toolkits it builds are standalone agent skills: they report inconsistencies and propose extensions instead of rewriting themselves.
+
 ## インストール（Claude Code）
 
 ```
@@ -11,7 +13,7 @@
 
 ## インストール（claude.ai）
 
-リポジトリのルートで`scripts/build-skill.sh toolkit-smith`を実行して`dist/toolkit-smith.skill`を作り，Customize > Skillsからアップロードする．
+リポジトリのルートで`(cd skills && zip -r ../toolkit-smith.skill toolkit-smith)`を実行して`toolkit-smith.skill`を作り，Customize > Skillsからアップロードする．
 
 ## 使い方
 
